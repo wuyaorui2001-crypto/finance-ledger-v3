@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T22:59:50",
+  "generated_at": "2026-12-14T23:03:17",
   "default_year": 2026,
   "years": {
     "2026": {
-      "total_expense": 91134.27,
+      "total_expense": 91234.27,
       "total_income": 83400.0,
-      "net_balance": -7734.27,
-      "expense_ratio": 109.3,
-      "monthly_avg_expense": 7594.52,
+      "net_balance": -7834.27,
+      "expense_ratio": 109.4,
+      "monthly_avg_expense": 7602.86,
       "monthly_avg_income": 8340.0,
-      "monthly_avg": 7594.52,
-      "daily_avg": 261.88,
+      "monthly_avg": 7602.86,
+      "daily_avg": 262.17,
       "months": [
         {
           "month": "01",
@@ -115,8 +115,8 @@
           "month": "12",
           "label": "12月",
           "income": 0,
-          "expense": 3000.0,
-          "balance": -3000.0,
+          "expense": 3100.0,
+          "balance": -3100.0,
           "expense_ratio": null,
           "has_data": true
         }
@@ -125,7 +125,7 @@
         {
           "name": "生存基线",
           "amount": 74929.0,
-          "percent": 82.2
+          "percent": 82.1
         },
         {
           "name": "弹性消耗",
@@ -139,8 +139,8 @@
         },
         {
           "name": "杠杆与生产力",
-          "amount": 2076.27,
-          "percent": 2.3
+          "amount": 2176.27,
+          "percent": 2.4
         },
         {
           "name": "资产与储备",
