@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-01T11:34:04",
+  "generated_at": "2026-12-14T22:59:50",
   "default_year": 2026,
   "years": {
     "2026": {
-      "total_expense": 82334.27,
+      "total_expense": 91134.27,
       "total_income": 83400.0,
-      "net_balance": 1065.73,
-      "expense_ratio": 98.7,
-      "monthly_avg_expense": 7484.93,
+      "net_balance": -7734.27,
+      "expense_ratio": 109.3,
+      "monthly_avg_expense": 7594.52,
       "monthly_avg_income": 8340.0,
-      "monthly_avg": 7484.93,
-      "daily_avg": 269.95,
+      "monthly_avg": 7594.52,
+      "daily_avg": 261.88,
       "months": [
         {
           "month": "01",
@@ -106,8 +106,8 @@
           "month": "11",
           "label": "11月",
           "income": 0,
-          "expense": 100.0,
-          "balance": -100.0,
+          "expense": 5900.0,
+          "balance": -5900.0,
           "expense_ratio": null,
           "has_data": true
         },
@@ -115,32 +115,32 @@
           "month": "12",
           "label": "12月",
           "income": 0,
-          "expense": 0,
-          "balance": 0,
+          "expense": 3000.0,
+          "balance": -3000.0,
           "expense_ratio": null,
-          "has_data": false
+          "has_data": true
         }
       ],
       "categories": [
         {
           "name": "生存基线",
-          "amount": 66529.0,
-          "percent": 80.8
+          "amount": 74929.0,
+          "percent": 82.2
         },
         {
           "name": "弹性消耗",
           "amount": 8806.0,
-          "percent": 10.7
+          "percent": 9.7
         },
         {
           "name": "精力与健康维护",
           "amount": 5123.0,
-          "percent": 6.2
+          "percent": 5.6
         },
         {
           "name": "杠杆与生产力",
-          "amount": 1676.27,
-          "percent": 2.0
+          "amount": 2076.27,
+          "percent": 2.3
         },
         {
           "name": "资产与储备",
@@ -149,11 +149,11 @@
         }
       ],
       "meta": {
-        "months_with_data": 11,
+        "months_with_data": 12,
         "months_with_income": 10,
-        "days_in_period": 305,
-        "last_record_date": "2026-11-01",
-        "record_count": 650
+        "days_in_period": 348,
+        "last_record_date": "2026-12-14",
+        "record_count": 693
       }
     },
     "2027": {
