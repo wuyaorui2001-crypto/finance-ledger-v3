@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T23:08:55",
+  "generated_at": "2026-12-16T21:21:34",
   "default_year": 2026,
   "years": {
     "2026": {
-      "total_expense": 91314.27,
+      "total_expense": 91334.27,
       "total_income": 102400.0,
-      "net_balance": 11085.73,
+      "net_balance": 11065.73,
       "expense_ratio": 89.2,
-      "monthly_avg_expense": 7609.52,
+      "monthly_avg_expense": 7611.19,
       "monthly_avg_income": 9309.09,
-      "monthly_avg": 7609.52,
-      "daily_avg": 261.65,
+      "monthly_avg": 7611.19,
+      "daily_avg": 260.96,
       "months": [
         {
           "month": "01",
@@ -115,8 +115,8 @@
           "month": "12",
           "label": "12月",
           "income": 0,
-          "expense": 3180.0,
-          "balance": -3180.0,
+          "expense": 3200.0,
+          "balance": -3200.0,
           "expense_ratio": null,
           "has_data": true
         }
@@ -124,7 +124,7 @@
       "categories": [
         {
           "name": "生存基线",
-          "amount": 74979.0,
+          "amount": 74999.0,
           "percent": 82.1
         },
         {
@@ -151,9 +151,9 @@
       "meta": {
         "months_with_data": 12,
         "months_with_income": 11,
-        "days_in_period": 349,
-        "last_record_date": "2026-12-15",
-        "record_count": 698
+        "days_in_period": 350,
+        "last_record_date": "2026-12-16",
+        "record_count": 700
       }
     },
     "2027": {
