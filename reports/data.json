@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T21:21:34",
+  "generated_at": "2026-12-16T22:16:47",
   "default_year": 2026,
   "years": {
     "2026": {
-      "total_expense": 91334.27,
+      "total_expense": 91374.27,
       "total_income": 102400.0,
-      "net_balance": 11065.73,
+      "net_balance": 11025.73,
       "expense_ratio": 89.2,
-      "monthly_avg_expense": 7611.19,
+      "monthly_avg_expense": 7614.52,
       "monthly_avg_income": 9309.09,
-      "monthly_avg": 7611.19,
-      "daily_avg": 260.96,
+      "monthly_avg": 7614.52,
+      "daily_avg": 261.07,
       "months": [
         {
           "month": "01",
@@ -115,8 +115,8 @@
           "month": "12",
           "label": "12月",
           "income": 0,
-          "expense": 3200.0,
-          "balance": -3200.0,
+          "expense": 3240.0,
+          "balance": -3240.0,
           "expense_ratio": null,
           "has_data": true
         }
@@ -129,7 +129,7 @@
         },
         {
           "name": "弹性消耗",
-          "amount": 8836.0,
+          "amount": 8856.0,
           "percent": 9.7
         },
         {
@@ -139,7 +139,7 @@
         },
         {
           "name": "杠杆与生产力",
-          "amount": 2176.27,
+          "amount": 2196.27,
           "percent": 2.4
         },
         {
@@ -153,7 +153,7 @@
         "months_with_income": 11,
         "days_in_period": 350,
         "last_record_date": "2026-12-16",
-        "record_count": 700
+        "record_count": 702
       }
     },
     "2027": {
