@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T12:45:29",
+  "generated_at": "2026-12-19T22:36:53",
   "default_year": 2026,
   "years": {
     "2026": {
-      "total_expense": 92040.27,
+      "total_expense": 92115.27,
       "total_income": 102400.0,
-      "net_balance": 10359.73,
-      "expense_ratio": 89.9,
-      "monthly_avg_expense": 7670.02,
+      "net_balance": 10284.73,
+      "expense_ratio": 90.0,
+      "monthly_avg_expense": 7676.27,
       "monthly_avg_income": 9309.09,
-      "monthly_avg": 7670.02,
-      "daily_avg": 260.74,
+      "monthly_avg": 7676.27,
+      "daily_avg": 260.95,
       "months": [
         {
           "month": "01",
@@ -115,8 +115,8 @@
           "month": "12",
           "label": "12月",
           "income": 0,
-          "expense": 3906.0,
-          "balance": -3906.0,
+          "expense": 3981.0,
+          "balance": -3981.0,
           "expense_ratio": null,
           "has_data": true
         }
@@ -125,12 +125,12 @@
         {
           "name": "生存基线",
           "amount": 75465.0,
-          "percent": 82.0
+          "percent": 81.9
         },
         {
           "name": "弹性消耗",
-          "amount": 8856.0,
-          "percent": 9.6
+          "amount": 8931.0,
+          "percent": 9.7
         },
         {
           "name": "精力与健康维护",
@@ -153,7 +153,7 @@
         "months_with_income": 11,
         "days_in_period": 353,
         "last_record_date": "2026-12-19",
-        "record_count": 707
+        "record_count": 708
       }
     },
     "2027": {
